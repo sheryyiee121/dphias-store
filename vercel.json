@@ -4,7 +4,7 @@
   "framework": "vite",
   "rewrites": [
     {
-      "source": "/((?!assets/).*)",
+      "source": "/((?!assets/|sitemap\\.xml|robots\\.txt).*)",
       "destination": "/index.html"
     }
   ],
@@ -46,6 +46,7 @@
     {
       "source": "/sitemap.xml",
       "headers": [
+        { "key": "Content-Type", "value": "application/xml; charset=utf-8" },
         { "key": "Cache-Control", "value": "public, max-age=86400" },
         { "key": "Expires", "value": "Thu, 31 Dec 2037 23:55:55 GMT" }
       ]
