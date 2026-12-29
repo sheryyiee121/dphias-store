@@ -22,7 +22,7 @@ function renderInlineLinks(text) {
   while ((match = pattern.exec(text)) !== null) {
     if (match.index > lastIndex) parts.push(text.slice(lastIndex, match.index))
     parts.push(
-      <a key={`${match[2]}-${match.index}`} href={match[2]} className="text-sky-300 hover:text-sky-200 underline underline-offset-4">
+      <a key={`${match[2]}-${match.index}`} href={match[2]} className="text-emerald-300 hover:text-lime-200 underline underline-offset-4">
         {match[1]}
       </a>
     )
@@ -34,7 +34,7 @@ function renderInlineLinks(text) {
 
 function BlogCard({ post }) {
   return (
-    <article className="group bg-white/[0.02] rounded-2xl overflow-hidden border border-white/5 hover:border-sky-500/15 transition-all duration-500 hover:-translate-y-2">
+    <article className="group bg-white/[0.02] rounded-2xl overflow-hidden border border-white/5 hover:border-emerald-500/15 transition-all duration-500 hover:-translate-y-2">
       <div className="relative overflow-hidden aspect-[16/10]">
         <img
           src={post.img}
@@ -46,11 +46,11 @@ function BlogCard({ post }) {
           height={400}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] via-black/20 to-transparent" />
-        <span className="absolute top-4 left-4 bg-sky-600 text-white text-[10px] font-bold px-2.5 py-1 rounded">
+        <span className="absolute top-4 left-4 bg-emerald-600 text-white text-[10px] font-bold px-2.5 py-1 rounded">
           {post.tag}
         </span>
         <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-          <div className="w-14 h-14 rounded-full bg-sky-600/90 flex items-center justify-center shadow-[0_0_30px_rgba(14,165,233,0.5)]">
+          <div className="w-14 h-14 rounded-full bg-emerald-600/90 flex items-center justify-center shadow-[0_0_30px_rgba(16,185,129,0.5)]">
             <Play size={20} className="text-white ml-0.5 fill-white" />
           </div>
         </div>
@@ -62,18 +62,18 @@ function BlogCard({ post }) {
           <span>•</span>
           <time dateTime={post.date}>{new Date(post.date).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}</time>
         </div>
-        <h3 className="text-white font-bold text-lg mb-3 group-hover:text-sky-400 transition-colors leading-snug">
+        <h3 className="text-white font-bold text-lg mb-3 group-hover:text-emerald-400 transition-colors leading-snug">
           {post.title}
         </h3>
         <p className="text-gray-500 text-sm leading-relaxed mb-4">{post.desc}</p>
         <div className="flex flex-wrap gap-1.5 mb-5">
           {post.keywords.slice(0, 3).map((kw) => (
-            <span key={kw} className="text-[10px] text-sky-300 bg-sky-500/10 px-2 py-0.5 rounded-full">{kw}</span>
+            <span key={kw} className="text-[10px] text-emerald-300 bg-emerald-500/10 px-2 py-0.5 rounded-full">{kw}</span>
           ))}
         </div>
         <a
           href={`/blog/${post.slug}`}
-          className="inline-flex items-center gap-2 text-sky-400 text-sm font-bold group-hover:gap-3 transition-all"
+          className="inline-flex items-center gap-2 text-emerald-400 text-sm font-bold group-hover:gap-3 transition-all"
         >
           READ MORE <ArrowRight size={14} />
         </a>
@@ -88,7 +88,7 @@ function FullBlogArticle({ post, highlighted, standalone = false }) {
     <article
       id={`blog-${post.slug}`}
       className={`blog-article-deferred scroll-mt-28 rounded-2xl border overflow-hidden transition-all duration-500 ${
-        highlighted ? 'border-sky-500/40 shadow-[0_0_40px_rgba(14,165,233,0.12)]' : 'border-white/5'
+        highlighted ? 'border-emerald-500/40 shadow-[0_0_40px_rgba(16,185,129,0.12)]' : 'border-white/5'
       } bg-white/[0.02]`}
       itemScope
       itemType="https://schema.org/BlogPosting"
@@ -105,7 +105,7 @@ function FullBlogArticle({ post, highlighted, standalone = false }) {
           height={380}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] via-black/50 to-transparent" />
-        <span className="absolute top-5 left-5 bg-sky-600 text-white text-xs font-bold px-3 py-1.5 rounded-lg">{post.tag}</span>
+        <span className="absolute top-5 left-5 bg-emerald-600 text-white text-xs font-bold px-3 py-1.5 rounded-lg">{post.tag}</span>
       </div>
 
       <div className="p-8 sm:p-10">
@@ -125,9 +125,9 @@ function FullBlogArticle({ post, highlighted, standalone = false }) {
         <p className="text-gray-400 text-base sm:text-lg mb-6 leading-relaxed" itemProp="description">{post.desc}</p>
 
         <div className="flex flex-wrap gap-2 mb-8 pb-8 border-b border-white/5">
-          <Tag size={14} className="text-sky-400 mt-0.5 shrink-0" />
+          <Tag size={14} className="text-emerald-400 mt-0.5 shrink-0" />
           {post.keywords.map((kw) => (
-            <span key={kw} className="text-xs text-sky-300 bg-sky-500/10 border border-sky-500/20 px-3 py-1 rounded-full">{kw}</span>
+            <span key={kw} className="text-xs text-emerald-300 bg-emerald-500/10 border border-emerald-500/20 px-3 py-1 rounded-full">{kw}</span>
           ))}
         </div>
 
@@ -137,7 +137,7 @@ function FullBlogArticle({ post, highlighted, standalone = false }) {
             <ol className="grid sm:grid-cols-2 gap-2">
               {post.toc.map((item, i) => (
                 <li key={item.id}>
-                  <a href={`#${item.id}`} className="text-sm text-sky-300 hover:text-sky-200 transition-colors">
+                  <a href={`#${item.id}`} className="text-sm text-emerald-300 hover:text-lime-200 transition-colors">
                     {i + 1}. {item.label}
                   </a>
                 </li>
@@ -153,7 +153,7 @@ function FullBlogArticle({ post, highlighted, standalone = false }) {
                 <h2 className="text-xl sm:text-2xl font-black text-white mb-4">{section.heading}</h2>
                 {section.subsections?.map((subsection) => (
                   <div key={subsection.heading} className="mt-6">
-                    <h3 className="text-lg font-bold text-sky-100 mb-3">{subsection.heading}</h3>
+                    <h3 className="text-lg font-bold text-emerald-100 mb-3">{subsection.heading}</h3>
                     {subsection.paragraphs.map((paragraph, i) => (
                       <p key={i} className="text-gray-300 text-base leading-relaxed mb-4">{renderInlineLinks(paragraph)}</p>
                     ))}
@@ -184,7 +184,7 @@ function FullBlogArticle({ post, highlighted, standalone = false }) {
             <ul className="list-disc pl-5 space-y-2">
               {post.externalSources.map((source) => (
                 <li key={source.url}>
-                  <a href={source.url} target="_blank" rel="noopener noreferrer" className="text-sky-300 hover:text-sky-200 underline underline-offset-4">
+                  <a href={source.url} target="_blank" rel="noopener noreferrer" className="text-emerald-300 hover:text-lime-200 underline underline-offset-4">
                     {source.label}
                   </a>
                 </li>
@@ -207,14 +207,14 @@ function FullBlogArticle({ post, highlighted, standalone = false }) {
           </section>
         )}
 
-        <div className="mt-8 p-5 sm:p-6 rounded-xl bg-gradient-to-r from-sky-500/10 to-cyan-500/5 border border-sky-500/20">
+        <div className="mt-8 p-5 sm:p-6 rounded-xl bg-gradient-to-r from-emerald-500/10 to-lime-500/5 border border-emerald-500/20">
           <p className="text-white font-bold mb-1">Ready to start streaming?</p>
           <p className="text-gray-400 text-sm mb-4">
             IPTV packages from £49 Standard, £59 Premium, £69 Ultimate — Fire Stick, Sky Glass & Smart TV compatible.
           </p>
           <a
             href="#pricing"
-            className="inline-flex items-center gap-2 bg-gradient-to-r from-sky-500 via-sky-400 to-cyan-400 text-white font-bold text-sm px-6 py-3 rounded-xl ring-1 ring-sky-400/30 hover:shadow-[0_8px_30px_rgba(56,189,248,0.4)] transition-all"
+            className="inline-flex items-center gap-2 bg-gradient-to-r from-emerald-500 via-emerald-400 to-lime-400 text-white font-bold text-sm px-6 py-3 rounded-xl ring-1 ring-emerald-400/30 hover:shadow-[0_8px_30px_rgba(16,185,129,0.4)] transition-all"
           >
             View IPTV Packages <ArrowRight size={14} />
           </a>
@@ -249,9 +249,9 @@ export default function Blog({ selectedSlug: selectedSlugProp = null }) {
       <section id="blog" className="relative py-28 bg-[#0a0a0a] overflow-hidden">
         <div className="relative w-full max-w-4xl mx-auto px-6 sm:px-8 lg:px-12">
           <nav aria-label="Breadcrumb" className="mb-8 text-sm text-gray-500">
-            <a href="/" className="hover:text-sky-400">Home</a>
+            <a href="/" className="hover:text-emerald-400">Home</a>
             <span className="mx-2">/</span>
-            <a href="/blog" className="hover:text-sky-400">Blog</a>
+            <a href="/blog" className="hover:text-emerald-400">Blog</a>
             <span className="mx-2">/</span>
             <span className="text-gray-300">{selectedPost.title}</span>
           </nav>
@@ -263,16 +263,16 @@ export default function Blog({ selectedSlug: selectedSlugProp = null }) {
 
   return (
     <section id="blog" className="relative py-28 bg-[#0a0a0a] overflow-hidden">
-      <div className="absolute top-0 left-1/3 w-[500px] h-[500px] bg-sky-900/5 rounded-full blur-[180px]" />
+      <div className="absolute top-0 left-1/3 w-[500px] h-[500px] bg-emerald-950/5 rounded-full blur-[180px]" />
 
       <div className="relative w-full max-w-[1440px] mx-auto px-6 sm:px-8 lg:px-12">
         <div className="text-center mb-16">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-sky-500/10 border border-sky-500/20 mb-6">
-            <span className="text-sky-400 text-xs font-bold uppercase tracking-widest">IPTV UK Blog & Guides</span>
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 mb-6">
+            <span className="text-emerald-400 text-xs font-bold uppercase tracking-widest">IPTV UK Blog & Guides</span>
           </div>
           <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-5">
             IPTV Packages{' '}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-500 to-cyan-400">UK Guides</span>
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-500 to-lime-400">UK Guides</span>
           </h2>
           <p className="text-gray-500 max-w-2xl mx-auto text-lg">
             Expert guides on IPTV packages UK, FIFA World Cup 2026 streaming, Amazon Fire Stick setup, Sky Glass, Sky Sports IPTV, and premium subscriptions for UK viewers.

@@ -15,8 +15,8 @@ export default function Privacy() {
           <section>
             <h2 className="text-xl font-bold text-white mb-3">1. Who we are</h2>
             <p>
-              This policy explains how Quick TV Packages uses information when you visit{' '}
-              <a href="https://www.quicktvpackages.co.uk/" className="text-sky-400 hover:underline">www.quicktvpackages.co.uk</a>
+              This policy explains how Sophia Store uses information when you visit{' '}
+              <a href="https://sophiapro.store/" className="text-emerald-400 hover:underline">sophiapro.store</a>
               {' '}or contact us about an IPTV subscription.
             </p>
           </section>
@@ -65,10 +65,10 @@ export default function Privacy() {
             <h2 className="text-xl font-bold text-white mb-3">7. Contact</h2>
             <p>
               Email:{' '}
-              <a href="mailto:muhammad.sherazz932@gmail.com" className="text-sky-400 hover:underline">muhammad.sherazz932@gmail.com</a>
+              <a href="mailto:luxetrade4@gmail.com" className="text-emerald-400 hover:underline">luxetrade4@gmail.com</a>
               <br />
               Phone / WhatsApp:{' '}
-              <a href="tel:+447307389955" className="text-sky-400 hover:underline">+44 7307 389955</a>
+              <a href="tel:+447307389955" className="text-emerald-400 hover:underline">+44 7307 389955</a>
             </p>
           </section>
         </div>

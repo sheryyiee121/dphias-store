@@ -53,7 +53,7 @@ const plans = [
 
 export default function Pricing() {
   return (
-    <section id="pricing" className="relative py-28 bg-[#050505] overflow-hidden">
+    <section id="pricing" className="relative py-28 bg-[#070a08] overflow-hidden">
       {/* Background */}
       <div className="absolute inset-0">
         <img
@@ -66,19 +66,17 @@ export default function Pricing() {
           className="w-full h-full object-cover opacity-[0.04]"
         />
       </div>
-      <div className="absolute top-1/4 left-0 w-[400px] h-[400px] bg-sky-900/5 rounded-full blur-[180px]" />
-      <div className="absolute bottom-1/4 right-0 w-[300px] h-[300px] bg-sky-900/5 rounded-full blur-[150px]" />
+      <div className="absolute top-1/4 left-0 w-[400px] h-[400px] bg-emerald-950/5 rounded-full blur-[180px]" />
+      <div className="absolute bottom-1/4 right-0 w-[300px] h-[300px] bg-emerald-950/5 rounded-full blur-[150px]" />
 
       <div className="relative w-full max-w-[1440px] mx-auto px-6 sm:px-8 lg:px-12">
         <div className="text-center mb-16">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-sky-500/10 border border-sky-500/20 mb-6">
-            <span className="text-sky-400 text-xs font-bold uppercase tracking-widest">Firestick • Sky Glass • 4K • 8K</span>
+          <div className="inline-flex items-center gap-2 border-l-2 border-lime-400 bg-white/[0.04] px-4 py-2 mb-6">
+            <span className="text-emerald-400 text-xs font-bold uppercase tracking-widest">Firestick • Sky Glass • 4K • 8K</span>
           </div>
-          <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-5">
-            Best Prices for{' '}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-500 to-cyan-400">
-              4K & 8K Streaming
-            </span>
+          <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-5 tracking-[-0.04em]">
+            Choose your{' '}
+            <span className="text-lime-400">screen time.</span>
           </h2>
           <p className="text-gray-500 max-w-2xl mx-auto text-lg">
             Premium IPTV packages for Amazon Firestick, Sky Glass, Fire TV Stick & all Smart TVs — 28,000+ channels in stunning 4K & 8K quality
@@ -90,28 +88,28 @@ export default function Pricing() {
             <div
               key={i}
               className={`relative rounded-2xl border transition-all duration-500 hover:-translate-y-3 overflow-hidden ${plan.popular
-                  ? 'bg-gradient-to-b from-sky-600/15 via-sky-900/10 to-transparent border-sky-500/30 shadow-[0_0_60px_rgba(14,165,233,0.1)]'
-                  : 'bg-white/[0.02] border-white/5 hover:border-sky-500/15'
+                  ? 'bg-gradient-to-b from-emerald-600/15 via-emerald-950/10 to-transparent border-emerald-500/30 shadow-[0_0_60px_rgba(16,185,129,0.1)]'
+                  : 'bg-white/[0.02] border-white/5 hover:border-emerald-500/15'
                 }`}
             >
-              {plan.popular && <div className="absolute top-0 left-1/2 -translate-x-1/2 w-40 h-40 bg-sky-600/10 rounded-full blur-[60px]" />}
+              {plan.popular && <div className="absolute top-0 left-1/2 -translate-x-1/2 w-40 h-40 bg-emerald-600/10 rounded-full blur-[60px]" />}
 
               {plan.badge && (
-                <div className="absolute -top-px left-0 right-0 h-1 bg-gradient-to-r from-sky-600 via-sky-500 to-cyan-400" />
+                <div className="absolute -top-px left-0 right-0 h-1 bg-gradient-to-r from-emerald-600 via-emerald-500 to-lime-400" />
               )}
 
               <div className="relative p-6">
                 {plan.badge && (
-                  <span className="inline-block bg-gradient-to-r from-sky-500 to-cyan-400 text-white text-[9px] font-bold px-2.5 py-1 rounded-md mb-3">{plan.badge}</span>
+                  <span className="inline-block bg-gradient-to-r from-emerald-500 to-lime-400 text-white text-[9px] font-bold px-2.5 py-1 rounded-md mb-3">{plan.badge}</span>
                 )}
 
-                <div className={`w-11 h-11 rounded-xl mb-4 flex items-center justify-center ${plan.popular ? 'bg-sky-500/15' : 'bg-white/[0.03]'}`}>
-                  <plan.icon size={20} className={plan.popular ? 'text-sky-400' : 'text-gray-500'} />
+                <div className={`w-11 h-11 rounded-xl mb-4 flex items-center justify-center ${plan.popular ? 'bg-emerald-500/15' : 'bg-white/[0.03]'}`}>
+                  <plan.icon size={20} className={plan.popular ? 'text-emerald-400' : 'text-gray-500'} />
                 </div>
 
                 <h3 className="text-white font-bold text-lg mb-1">{plan.name}</h3>
                 <div className="flex items-baseline gap-1 mb-1">
-                  <span className={`text-4xl font-black ${plan.popular ? 'text-transparent bg-clip-text bg-gradient-to-r from-sky-500 to-cyan-400' : 'text-white'}`}>
+                  <span className={`text-4xl font-black ${plan.popular ? 'text-transparent bg-clip-text bg-gradient-to-r from-emerald-500 to-lime-400' : 'text-white'}`}>
                     {plan.price}
                   </span>
                 </div>
@@ -120,8 +118,8 @@ export default function Pricing() {
                 <div className="space-y-2.5 mb-5">
                   {plan.features.map((feature, j) => (
                     <div key={j} className="flex items-center gap-2.5">
-                      <div className={`w-4 h-4 rounded-full flex items-center justify-center flex-shrink-0 ${plan.popular ? 'bg-sky-500/15' : 'bg-white/5'}`}>
-                        <Check size={9} className={plan.popular ? 'text-sky-400' : 'text-gray-500'} />
+                      <div className={`w-4 h-4 rounded-full flex items-center justify-center flex-shrink-0 ${plan.popular ? 'bg-emerald-500/15' : 'bg-white/5'}`}>
+                        <Check size={9} className={plan.popular ? 'text-emerald-400' : 'text-gray-500'} />
                       </div>
                       <span className="text-gray-300 text-xs">{feature}</span>
                     </div>
@@ -129,7 +127,7 @@ export default function Pricing() {
                 </div>
 
                 {plan.note && (
-                  <p className="text-sky-400/60 text-[10px] mb-4 leading-relaxed">{plan.note}</p>
+                  <p className="text-emerald-400/60 text-[10px] mb-4 leading-relaxed">{plan.note}</p>
                 )}
 
                 <a
@@ -143,8 +141,8 @@ export default function Pricing() {
                     })
                   }
                   className={`block text-center font-bold text-sm py-3.5 rounded-xl transition-all duration-300 ${plan.popular
-                      ? 'bg-gradient-to-r from-sky-500 via-sky-400 to-cyan-400 text-white ring-1 ring-sky-400/30 hover:from-sky-400 hover:via-sky-300 hover:to-cyan-300 hover:shadow-[0_8px_30px_rgba(56,189,248,0.4)]'
-                      : 'border border-white/10 text-white hover:bg-sky-500/10 hover:border-sky-400/30 hover:shadow-[0_4px_20px_rgba(56,189,248,0.15)]'
+                      ? 'bg-gradient-to-r from-emerald-500 via-emerald-400 to-lime-400 text-white ring-1 ring-emerald-400/30 hover:from-emerald-400 hover:via-emerald-300 hover:to-lime-300 hover:shadow-[0_8px_30px_rgba(16,185,129,0.4)]'
+                      : 'border border-white/10 text-white hover:bg-emerald-500/10 hover:border-emerald-400/30 hover:shadow-[0_4px_20px_rgba(16,185,129,0.15)]'
                     }`}
                 >
                   {plan.cta}

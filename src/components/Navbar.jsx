@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { motion as Motion, AnimatePresence } from 'framer-motion';
-import { Menu, X, Flame, Phone, Mail } from 'lucide-react';
+import { Menu, X, ShoppingBag, Phone, Mail } from 'lucide-react';
 
 const navLinks = [
   { label: "HOME", href: "/" },
@@ -39,11 +39,11 @@ export default function Navbar() {
               className="w-full bg-black/40 backdrop-blur-md border-b border-white/5"
             >
               <div className="max-w-[1440px] mx-auto px-6 sm:px-8 lg:px-12 py-2 flex justify-end gap-6 text-xs text-gray-400">
-                <a href="tel:+447307389955" className="flex items-center gap-1.5 hover:text-sky-400 transition-colors">
+                <a href="tel:+447307389955" className="flex items-center gap-1.5 hover:text-emerald-400 transition-colors">
                   <Phone size={11} /> +44 7307 389955
                 </a>
-                <a href="mailto:muhammad.sherazz932@gmail.com" className="flex items-center gap-1.5 hover:text-sky-400 transition-colors">
-                  <Mail size={11} /> muhammad.sherazz932@gmail.com
+                <a href="mailto:luxetrade4@gmail.com" className="flex items-center gap-1.5 hover:text-emerald-400 transition-colors">
+                  <Mail size={11} /> luxetrade4@gmail.com
                 </a>
               </div>
             </Motion.div>
@@ -53,20 +53,20 @@ export default function Navbar() {
         <div className="flex justify-center w-full max-w-[1440px] mx-auto">
           <div
             className={`w-full flex items-center justify-between transition-all duration-500 overflow-hidden ${scrolled
-                ? 'bg-black/80 backdrop-blur-none md:backdrop-blur-xl border border-white/10 shadow-[0_8px_30px_rgba(0,0,0,0.5)] rounded-full px-6 py-3 max-w-5xl'
+                ? 'bg-[#07110d]/90 backdrop-blur-none md:backdrop-blur-xl border border-emerald-400/15 shadow-[0_14px_50px_rgba(0,0,0,0.55)] rounded-2xl px-5 py-3 max-w-6xl'
                 : 'bg-transparent px-6 sm:px-8 lg:px-12 py-5'
               }`}
           >
             <a href="/" className="flex items-center gap-3 group relative z-50">
               <Motion.div
                 whileHover={{ scale: 1.05 }}
-                className="w-10 h-10 rounded-xl bg-gradient-to-br from-sky-500 to-sky-700 flex items-center justify-center shadow-[0_0_20px_rgba(14,165,233,0.3)] group-hover:shadow-[0_0_30px_rgba(14,165,233,0.6)] transition-all"
+                className="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-emerald-700 flex items-center justify-center shadow-[0_0_20px_rgba(16,185,129,0.3)] group-hover:shadow-[0_0_30px_rgba(16,185,129,0.6)] transition-all"
               >
-                <Flame size={20} className="text-white" />
+                <ShoppingBag size={20} className="text-white" />
               </Motion.div>
               <div className="leading-tight">
-                <span className="block text-white font-black text-sm tracking-tight">FIRESTICK</span>
-                <span className="block text-sky-400 text-[8px] font-bold tracking-[0.2em] uppercase">Sky Glass • 4K • 8K</span>
+                <span className="block text-white font-black text-sm tracking-[0.08em]">SOPHIA</span>
+                <span className="block text-emerald-400 text-[8px] font-bold tracking-[0.28em] uppercase">Store • 4K • 8K</span>
               </div>
             </a>
 
@@ -78,7 +78,7 @@ export default function Navbar() {
                   className="text-xs text-gray-300 hover:text-white font-bold tracking-wider relative group uppercase"
                 >
                   {link.label}
-                  <span className="absolute -bottom-1.5 left-0 w-0 h-0.5 bg-sky-500 group-hover:w-full transition-all duration-300"></span>
+                  <span className="absolute -bottom-1.5 left-0 w-0 h-0.5 bg-emerald-500 group-hover:w-full transition-all duration-300"></span>
                 </a>
               ))}
 
@@ -86,7 +86,7 @@ export default function Navbar() {
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
                 href="/pricing"
-                className="bg-gradient-to-r from-sky-500 to-cyan-400 text-white font-bold text-xs uppercase tracking-wider px-6 py-2.5 rounded-full shadow-[0_0_20px_rgba(56,189,248,0.3)] hover:shadow-[0_0_30px_rgba(56,189,248,0.5)] transition-all"
+                className="bg-lime-400 text-[#07110d] font-black text-xs uppercase tracking-wider px-6 py-3 rounded-xl shadow-[0_8px_26px_rgba(163,230,53,0.18)] hover:bg-lime-300 transition-all"
               >
                 Get Started
               </Motion.a>
@@ -139,7 +139,7 @@ export default function Navbar() {
                 whileTap={{ scale: 0.95 }}
                 href="/pricing"
                 onClick={() => setMobileMenuOpen(false)}
-                className="mt-6 w-full text-center bg-gradient-to-r from-sky-500 to-cyan-400 text-white font-black text-lg uppercase tracking-widest px-8 py-4 rounded-2xl shadow-[0_0_30px_rgba(56,189,248,0.3)]"
+                className="mt-6 w-full text-center bg-lime-400 text-[#07110d] font-black text-lg uppercase tracking-widest px-8 py-4 rounded-xl"
               >
                 Get Started
               </Motion.a>

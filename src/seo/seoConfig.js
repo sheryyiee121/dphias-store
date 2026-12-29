@@ -3,8 +3,8 @@
  * Note: Google ignores meta keywords; Bing may use lightly. Title + description + body copy matter most.
  */
 
-export const SITE_URL = 'https://www.quicktvpackages.co.uk'
-export const SITE_NAME = 'Firestick Packages Store UK'
+export const SITE_URL = 'https://sophiapro.store'
+export const SITE_NAME = 'Sophia Store'
 
 /** Unique search phrases from your Wordstream list (deduped; noisy duplicates removed) */
 export const RESEARCH_KEYWORDS = [
@@ -201,39 +201,39 @@ export const PAGE_SEO = {
       'FAQ for Firestick IPTV UK: devices, Sky Glass, contracts, activation, 4K/8K streaming, and multi-TV Firestick packages.',
   },
   '/contact': {
-    title: 'Contact Firestick IPTV UK | WhatsApp Support | Quick TV Packages',
+    title: 'Contact Firestick IPTV UK | WhatsApp Support | Sophia Store',
     description:
-      'Contact Quick TV Packages for Firestick, Sky Glass and IPTV UK support. WhatsApp activation and UK-based help.',
+      'Contact Sophia Store for Firestick, Sky Glass and IPTV UK support. WhatsApp activation and UK-based help.',
   },
   '/about': {
-    title: 'About Quick TV Packages | Firestick & Sky Glass IPTV UK',
+    title: 'About Sophia Store | Firestick & Sky Glass IPTV UK',
     description:
-      'About Quick TV Packages: UK IPTV for Amazon Firestick, Sky Glass and Smart TVs. Contact, support hours and how we work.',
+      'About Sophia Store: UK IPTV for Amazon Firestick, Sky Glass and Smart TVs. Contact, support hours and how we work.',
   },
   '/terms': {
-    title: 'Terms & Conditions | Quick TV Packages',
+    title: 'Terms & Conditions | Sophia Store',
     description:
-      'Terms and conditions for Quick TV Packages IPTV subscriptions, including our 15-day refund policy if the service does not work.',
+      'Terms and conditions for Sophia Store IPTV subscriptions, including our 15-day refund policy if the service does not work.',
   },
   '/refund': {
-    title: 'Refund Policy | Quick TV Packages',
+    title: 'Refund Policy | Sophia Store',
     description:
-      '15-day refund policy for Quick TV Packages IPTV subscriptions if the service does not work.',
+      '15-day refund policy for Sophia Store IPTV subscriptions if the service does not work.',
   },
   '/refund-policy': {
-    title: 'Refund Policy | Quick TV Packages',
+    title: 'Refund Policy | Sophia Store',
     description:
-      '15-day refund policy for Quick TV Packages IPTV subscriptions if the service does not work.',
+      '15-day refund policy for Sophia Store IPTV subscriptions if the service does not work.',
   },
   '/refunds-policy': {
-    title: 'Refund Policy | Quick TV Packages',
+    title: 'Refund Policy | Sophia Store',
     description:
-      '15-day refund policy for Quick TV Packages IPTV subscriptions if the service does not work.',
+      '15-day refund policy for Sophia Store IPTV subscriptions if the service does not work.',
   },
   '/privacy': {
-    title: 'Privacy Policy | Quick TV Packages',
+    title: 'Privacy Policy | Sophia Store',
     description:
-      'Privacy policy for Quick TV Packages: what data we collect via the contact form, WhatsApp, analytics and ads, and how to contact us.',
+      'Privacy policy for Sophia Store: what data we collect via the contact form, WhatsApp, analytics and ads, and how to contact us.',
   },
 }
 

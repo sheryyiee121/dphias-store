@@ -45,7 +45,7 @@ export default function BlogPost() {
             <article className="max-w-4xl mx-auto px-6 sm:px-8">
                 <Link
                     to="/#blog"
-                    className="inline-flex items-center gap-2 text-sky-400 text-sm font-semibold mb-8 hover:gap-3 transition-all"
+                    className="inline-flex items-center gap-2 text-emerald-400 text-sm font-semibold mb-8 hover:gap-3 transition-all"
                 >
                     <ArrowLeft size={14} /> All IPTV guides
                 </Link>
@@ -61,7 +61,7 @@ export default function BlogPost() {
                         decoding="async"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] via-black/40 to-transparent" />
-                    <span className="absolute top-5 left-5 bg-sky-600 text-white text-xs font-bold px-3 py-1.5 rounded-lg">
+                    <span className="absolute top-5 left-5 bg-emerald-600 text-white text-xs font-bold px-3 py-1.5 rounded-lg">
                         {post.tag}
                     </span>
                 </div>
@@ -86,14 +86,14 @@ export default function BlogPost() {
                     ))}
                 </div>
 
-                <div className="mt-10 p-5 sm:p-6 rounded-xl bg-gradient-to-r from-sky-500/10 to-cyan-500/5 border border-sky-500/20">
+                <div className="mt-10 p-5 sm:p-6 rounded-xl bg-gradient-to-r from-emerald-500/10 to-lime-500/5 border border-emerald-500/20">
                     <p className="text-white font-bold mb-1">Ready to start streaming?</p>
                     <p className="text-gray-400 text-sm mb-4">
                         IPTV packages from £49 Standard, £59 Premium, £69 Ultimate — Fire Stick, Sky Glass & Smart TV compatible.
                     </p>
                     <Link
                         to="/#pricing"
-                        className="inline-flex items-center gap-2 bg-gradient-to-r from-sky-500 via-sky-400 to-cyan-400 text-white font-bold text-sm px-6 py-3 rounded-xl ring-1 ring-sky-400/30 hover:shadow-[0_8px_30px_rgba(56,189,248,0.4)] transition-all"
+                        className="inline-flex items-center gap-2 bg-gradient-to-r from-emerald-500 via-emerald-400 to-lime-400 text-white font-bold text-sm px-6 py-3 rounded-xl ring-1 ring-emerald-400/30 hover:shadow-[0_8px_30px_rgba(16,185,129,0.4)] transition-all"
                     >
                         View IPTV Packages <ArrowRight size={14} />
                     </Link>
@@ -106,7 +106,7 @@ export default function BlogPost() {
                     <ul className="space-y-3">
                         {more.map((p) => (
                             <li key={p.slug}>
-                                <Link to={`/blog/${p.slug}`} className="text-sky-400 hover:text-sky-300 font-semibold">
+                                <Link to={`/blog/${p.slug}`} className="text-emerald-400 hover:text-emerald-300 font-semibold">
                                     {p.title}
                                 </Link>
                             </li>

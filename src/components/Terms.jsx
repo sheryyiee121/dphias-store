@@ -7,7 +7,7 @@ const sections = [
     {
         heading: '1. About these terms',
         paragraphs: [
-            'These terms apply to your purchase and use of the IPTV subscription service sold by Quick TV Packages ("we", "us"). By placing an order, you agree to them.',
+            'These terms apply to your purchase and use of the IPTV subscription service sold by Sophia Store ("we", "us"). By placing an order, you agree to them.',
         ],
     },
     {
@@ -57,7 +57,7 @@ const sections = [
     {
         heading: '9. Contact us',
         paragraphs: [
-            'For orders, support or refund requests, contact us by email at muhammad.sherazz932@gmail.com or by phone or WhatsApp on +44 7307 389955.',
+            '            For orders, support or refund requests, contact us by email at luxetrade4@gmail.com or by phone or WhatsApp on +44 7307 389955.',
         ],
     },
 ]
@@ -86,8 +86,8 @@ export default function Terms() {
     return (
         <main className="relative bg-[#0a0a0a] pt-32 pb-24">
             <SeoHead
-                title="Terms & Conditions | Quick TV Packages"
-                description="Terms and conditions for Quick TV Packages IPTV subscriptions, including our 15-day refund policy if the service does not work."
+                title="Terms & Conditions | Sophia Store"
+                description="Terms and conditions for Sophia Store IPTV subscriptions, including our 15-day refund policy if the service does not work."
                 path="/terms"
             />
 

@@ -25,7 +25,7 @@ export const blogPosts = [
   {
     slug: 'firestick-packages-uk-2026',
     tag: 'Firestick Packages',
-    title: 'Firestick Packages UK 2026: Best Fire Stick TV Packages Compared',
+    title: 'Sophia Store 2026: Best Fire Stick TV Packages Compared',
     desc: 'Compare Firestick packages UK — Fire Stick packages, Firestick TV packages, channels, devices, and which plan fits Amazon Fire Stick and Sky Glass.',
     img: 'https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?w=600&q=70&auto=format&fit=crop',
     time: '8 min read',
@@ -550,7 +550,7 @@ export const blogPosts = [
         paragraphs: [
           'Sky Glass and Amazon Fire TV Stick are not direct substitutes. Sky Glass is a television with an integrated Sky experience and an internet-connected operating system. A Fire TV Stick is a streaming accessory that adds apps and Amazon’s Fire TV interface to an HDMI-equipped television.',
           'Sky Glass is usually the better choice when you want a complete replacement television and value a simple, built-in Sky service. Amazon Fire TV Stick is usually the more flexible choice when you already own a television and want to move the streaming device between rooms or televisions.',
-          'The strongest decision is not based only on the model names. Check the television’s current screen resolution, the apps you use, the number of rooms, the broadband connection and whether you want to add a TV package or retain only a streaming setup. Our [Firestick package guide](/pricing) explains the software packages available from Quick TV Packages, while Sky’s official pages define the television service itself.',
+          'The strongest decision is not based only on the model names. Check the television’s current screen resolution, the apps you use, the number of rooms, the broadband connection and whether you want to add a TV package or retain only a streaming setup. Our [Firestick package guide](/pricing) explains the software packages available from Sophia Store, while Sky’s official pages define the television service itself.',
         ],
       },
       {
