@@ -27,7 +27,7 @@ export default function Navbar() {
   return (
     <>
       <nav
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled ? 'pt-4 px-4 sm:px-6' : 'pt-0 px-0'
+        className={`fixed top-0 left-0 right-0 z-50 transition-[padding] duration-300 ${scrolled ? 'pt-4 px-4 sm:px-6' : 'pt-0 px-0'
           }`}
       >
         <AnimatePresence>
@@ -36,7 +36,7 @@ export default function Navbar() {
               initial={{ height: 0, opacity: 0 }}
               animate={{ height: 'auto', opacity: 1 }}
               exit={{ height: 0, opacity: 0 }}
-              className="w-full bg-black/40 backdrop-blur-md border-b border-white/5"
+              className="w-full bg-black/40"
             >
               <div className="max-w-[1440px] mx-auto px-6 sm:px-8 lg:px-12 py-2 flex justify-end gap-6 text-xs text-gray-400">
                 <a href="tel:+447307389955" className="flex items-center gap-1.5 hover:text-emerald-400 transition-colors">
@@ -52,8 +52,8 @@ export default function Navbar() {
 
         <div className="flex justify-center w-full max-w-[1440px] mx-auto">
           <div
-            className={`w-full flex items-center justify-between transition-all duration-500 overflow-hidden ${scrolled
-                ? 'bg-[#07110d]/90 backdrop-blur-none md:backdrop-blur-xl border border-emerald-400/15 shadow-[0_14px_50px_rgba(0,0,0,0.55)] rounded-2xl px-5 py-3 max-w-6xl'
+            className={`w-full flex items-center justify-between transition-[background-color,box-shadow,border-radius,padding] duration-300 overflow-hidden ${scrolled
+                ? 'bg-[#07110d]/95 shadow-[0_14px_50px_rgba(0,0,0,0.55)] rounded-2xl px-5 py-3 max-w-6xl'
                 : 'bg-transparent px-6 sm:px-8 lg:px-12 py-5'
               }`}
           >
