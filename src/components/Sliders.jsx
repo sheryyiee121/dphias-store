@@ -66,6 +66,7 @@ export default function Sliders() {
       <style>{`
         @keyframes posterMove { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(calc(-50% - 8px), 0, 0); } }
         @keyframes posterMoveReverse { from { transform: translate3d(calc(-50% - 8px), 0, 0); } to { transform: translate3d(0, 0, 0); } }
+        .poster-track, .poster-track-reverse { will-change: transform; }
         .poster-track { animation: posterMove 28s linear infinite; }
         .poster-track-reverse { animation: posterMoveReverse 32s linear infinite; }
         .poster-track:hover, .poster-track-reverse:hover { animation-play-state: paused; }

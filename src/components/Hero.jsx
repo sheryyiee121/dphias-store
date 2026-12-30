@@ -2,7 +2,7 @@ import { Play, ChevronRight } from 'lucide-react'
 
 export default function Hero() {
   return (
-    <section id="home" className="relative min-h-[760px] flex items-center overflow-hidden bg-[#070a08] lg:min-h-screen">
+    <section id="home" className="relative min-h-[100svh] flex items-center overflow-hidden bg-[#070a08] lg:min-h-screen">
       <div className="absolute inset-0">
         <img
           src="https://images.unsplash.com/photo-1593784991095-a205069470b6?w=1200&q=72&auto=format&fit=crop"
