@@ -1,14 +1,14 @@
 import { Zap, Globe, Trophy, Tv2, Headphones, Star, EyeOff, Download } from 'lucide-react'
 
 const features = [
-  { icon: Zap, title: 'Instant Activation', desc: 'Get started within minutes. Works on Firestick, Sky Glass & all Smart TVs.' },
-  { icon: Globe, title: '4K & 8K Streaming', desc: 'Crystal-clear 4K & 8K Ultra HD streaming on all devices.' },
-  { icon: Trophy, title: 'Top Value', desc: 'Premium quality 4K/8K streaming at the most competitive prices.' },
-  { icon: Tv2, title: '28,000+ Channels', desc: 'Live sports, movies, TV shows & international content.' },
-  { icon: Headphones, title: 'UK-Based Support', desc: '24/7 dedicated customer support team based in the UK.' },
-  { icon: Star, title: 'Sky Glass Ready', desc: 'Full support for Sky Glass, Firestick & Fire TV Stick 4K.' },
-  { icon: EyeOff, title: 'Ad-Free Viewing', desc: 'Enjoy uninterrupted streaming with zero advertisements.' },
-  { icon: Download, title: 'Offline Viewing', desc: 'Download your favourite content and watch it offline.' },
+  { icon: Zap, title: 'Activation by Enquiry', desc: 'Contact the team to confirm order steps and activation timing for your selected package.' },
+  { icon: Globe, title: '4K & 8K Package Options', desc: 'Check the listed streaming formats and confirm support for your device and selected plan.' },
+  { icon: Trophy, title: 'Prepaid Plan Choices', desc: 'Compare the listed package prices and durations before deciding which option fits.' },
+  { icon: Tv2, title: 'Channel Package', desc: 'The package listing describes live sports, films, television and international content.' },
+  { icon: Headphones, title: 'Customer Support', desc: 'Contact the team by WhatsApp, phone or email for package and setup questions.' },
+  { icon: Star, title: 'Sky Glass Compatibility', desc: 'Sky Glass and Fire TV Stick compatibility is listed for selected plans; check your package details.' },
+  { icon: EyeOff, title: 'Ad-Free Viewing', desc: 'Ad-free viewing is listed as a service feature; confirm availability for your chosen plan.' },
+  { icon: Download, title: 'Mobile Downloads', desc: 'Download support is listed for selected plans. Check app and device requirements before ordering.' },
 ]
 
 export default function Features() {

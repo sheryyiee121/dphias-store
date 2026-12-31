@@ -16,10 +16,10 @@ export default function FAQ() {
                         <HelpCircle size={14} className="text-emerald-400" />
                         <span className="text-emerald-400 text-xs font-bold uppercase tracking-widest">Support</span>
                     </div>
-                    <h2 className="text-4xl sm:text-5xl font-black text-white mb-5">
+                    <h1 className="text-4xl sm:text-5xl font-black text-white mb-5">
                         Frequently Asked <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-500 to-lime-400">Questions</span>
-                    </h2>
-                    <p className="text-gray-400 text-lg">Everything you need to know about our Firestick and IPTV packages in the UK.</p>
+                    </h1>
+                    <p className="text-gray-400 text-lg">Find practical answers about SofiaPro packages, Fire TV Stick compatibility and setup in the UK.</p>
                 </div>
 
                 <div className="space-y-4">

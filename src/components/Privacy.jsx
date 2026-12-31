@@ -1,12 +1,8 @@
-import SeoHead from './SeoHead'
-
 const LAST_UPDATED = '13 November 2026'
 
 export default function Privacy() {
   return (
     <main className="relative bg-[#0a0a0a] pt-32 pb-24">
-      <SeoHead />
-
       <article className="max-w-3xl mx-auto px-6 sm:px-8">
         <h1 className="text-3xl sm:text-4xl font-black text-white mb-3 leading-tight">Privacy Policy</h1>
         <p className="text-gray-500 text-sm mb-10">Last updated: {LAST_UPDATED}</p>
@@ -15,7 +11,7 @@ export default function Privacy() {
           <section>
             <h2 className="text-xl font-bold text-white mb-3">1. Who we are</h2>
             <p>
-              This policy explains how Sophia Store uses information when you visit{' '}
+              This policy explains how SofiaPro uses information when you visit{' '}
               <a href="https://sophiapro.store/" className="text-emerald-400 hover:underline">sophiapro.store</a>
               {' '}or contact us about an IPTV subscription.
             </p>
@@ -27,7 +23,7 @@ export default function Privacy() {
             <ul className="list-disc pl-5 space-y-2">
               <li>Name, email address and message if you submit the contact form (this opens WhatsApp with those details).</li>
               <li>Phone number if you call or message us on WhatsApp (+44 7307 389955).</li>
-              <li>Technical data such as browser type, pages viewed and approximate location from Google Analytics (GA4), if you allow analytics cookies in your browser.</li>
+              <li>Technical data such as browser type, pages viewed and approximate location through Google Analytics 4. The site also records page-view and WhatsApp enquiry events for measurement.</li>
               <li>Ad-related data if Google AdSense is shown on the site.</li>
             </ul>
             <p className="mt-4">We do not ask you to create an account on this website.</p>

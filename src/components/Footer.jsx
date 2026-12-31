@@ -11,7 +11,7 @@ export default function Footer() {
           <div className="w-full max-w-[1440px] mx-auto px-6 sm:px-8 lg:px-12 flex flex-col sm:flex-row items-center justify-between gap-6">
             <div>
               <h3 className="text-white text-3xl sm:text-4xl font-black">Ready to Start Streaming?</h3>
-              <p className="text-white/70 mt-2 text-lg">Join thousands of happy customers across the UK.</p>
+              <p className="text-white/70 mt-2 text-lg">Compare package options for Fire TV Stick, Sky Glass and compatible Smart TVs.</p>
             </div>
             <a
               href="/pricing"
@@ -33,12 +33,12 @@ export default function Footer() {
                 <ShoppingBag size={22} className="text-white" />
               </div>
               <div className="leading-tight">
-                <span className="block text-white font-black text-base tracking-[0.08em]">SOPHIA</span>
-                <span className="block text-emerald-500 text-[9px] font-bold tracking-[0.28em] uppercase">Store • 4K • 8K</span>
+                <span className="block text-white font-black text-base tracking-[0.08em]">SofiaPro</span>
+                <span className="block text-emerald-500 text-[9px] font-bold tracking-[0.28em] uppercase">Streaming packages</span>
               </div>
             </div>
             <p className="text-gray-500 text-sm leading-relaxed max-w-xs">
-              The UK's leading IPTV provider with 28,000+ live channels in 4K & 8K quality. Compatible with Amazon Firestick, Sky Glass & all Smart TVs.
+              Explore prepaid IPTV packages for Amazon Fire TV Stick, Sky Glass and compatible Smart TVs. Compare the listed features, device limits and terms before enquiring.
             </p>
           </div>
 
@@ -98,7 +98,7 @@ export default function Footer() {
 
         <div className="mt-14 pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-gray-400 text-sm">
-            Copyright &copy; 2026 Sophia Store — Firestick • Sky Glass • Fire TV • 4K • 8K IPTV. All rights reserved.
+            Copyright &copy; 2026 SofiaPro — Firestick • Sky Glass • Fire TV streaming packages. All rights reserved.
           </p>
           <button
             type="button"

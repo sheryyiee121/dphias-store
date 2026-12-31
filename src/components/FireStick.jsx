@@ -92,12 +92,12 @@ export default function FireStick() {
               Firestick &{' '}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-500 to-lime-400">Sky Glass</span>
             </h2>
-            <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white leading-[1.05] mb-8">
+            <h3 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white leading-[1.05] mb-8">
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-lime-400 to-emerald-500">4K & 8K</span>
-            </h2>
+            </h3>
 
             <p className="text-gray-400 text-lg leading-relaxed mb-8 max-w-md">
-              Convert Any TV Into a Smart Entertainment Hub. Works perfectly with Amazon Firestick, Fire TV Stick 4K, Sky Glass & all Smart TVs — enjoy stunning 4K & 8K quality.
+              Explore streaming packages for Amazon Fire TV Stick, Fire TV Stick 4K, Sky Glass and compatible Smart TVs. Check your device and selected plan before getting in touch.
             </p>
 
             <a
@@ -113,8 +113,8 @@ export default function FireStick() {
               {[
                 { icon: Monitor, value: '4K/8K', label: 'Ultra HD' },
                 { icon: Wifi, value: '28,000+', label: 'Channels' },
-                { icon: Headphones, value: '24/7', label: 'Support' },
-                { icon: Zap, value: '99.9%', label: 'Uptime' },
+                { icon: Headphones, value: 'UK', label: 'Enquiries' },
+                { icon: Zap, value: '4', label: 'Plan options' },
               ].map((stat, i) => (
                 <div key={i} className="text-center p-5 bg-white/[0.02] rounded-2xl border border-white/5 hover:border-emerald-500/15 transition-colors">
                   <stat.icon size={20} className="text-emerald-400 mx-auto mb-3" />

@@ -14,7 +14,7 @@ function buildInquiryMessage({ name, email, message }) {
   ].join('\n')
 }
 
-export default function Contact() {
+export default function Contact({ standalone = false }) {
   const [form, setForm] = useState({ name: '', email: '', message: '' })
 
   const handleSubmit = (e) => {
@@ -43,10 +43,16 @@ export default function Contact() {
             <MessageCircle size={14} className="text-emerald-400" />
             <span className="text-emerald-400 text-xs font-bold uppercase tracking-widest">Get In Touch</span>
           </div>
-          <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-5">
+          {standalone ? (
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-5">
+              Contact <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-500 to-lime-400">SofiaPro</span>
+            </h1>
+          ) : (
+            <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-5">
             Contact{' '}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-500 to-lime-400">Us</span>
-          </h2>
+            </h2>
+          )}
         </div>
 
         <div className="grid lg:grid-cols-2 gap-12 max-w-5xl mx-auto">

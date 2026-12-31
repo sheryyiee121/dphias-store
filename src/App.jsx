@@ -86,7 +86,7 @@ function App() {
     return (
       <PageLayout>
         <div className="pt-16 min-h-[70vh]">
-          <Pricing />
+          <Pricing standalone />
         </div>
       </PageLayout>
     )
@@ -116,7 +116,7 @@ function App() {
     return (
       <PageLayout>
         <div className="pt-16 min-h-[70vh]">
-          <Contact />
+          <Contact standalone />
         </div>
       </PageLayout>
     )

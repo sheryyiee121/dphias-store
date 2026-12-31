@@ -1,5 +1,4 @@
 import { useEffect } from 'react'
-import SeoHead from './SeoHead'
 
 const LAST_UPDATED = '14 October 2026'
 
@@ -7,7 +6,7 @@ const sections = [
     {
         heading: '1. About these terms',
         paragraphs: [
-            'These terms apply to your purchase and use of the IPTV subscription service sold by Sophia Store ("we", "us"). By placing an order, you agree to them.',
+            'These terms apply to your purchase and use of a SofiaPro IPTV subscription ("we", "us"). By placing an order, you agree to them.',
         ],
     },
     {
@@ -57,7 +56,7 @@ const sections = [
     {
         heading: '9. Contact us',
         paragraphs: [
-            '            For orders, support or refund requests, contact us by email at luxetrade4@gmail.com or by phone or WhatsApp on +44 7307 389955.',
+            'For orders, support or refund requests, contact us by email at luxetrade4@gmail.com or by phone or WhatsApp on +44 7307 389955.',
         ],
     },
 ]
@@ -85,12 +84,6 @@ export default function Terms() {
 
     return (
         <main className="relative bg-[#0a0a0a] pt-32 pb-24">
-            <SeoHead
-                title="Terms & Conditions | Sophia Store"
-                description="Terms and conditions for Sophia Store IPTV subscriptions, including our 15-day refund policy if the service does not work."
-                path="/terms"
-            />
-
             <article className="max-w-3xl mx-auto px-6 sm:px-8">
                 <h1 className="text-3xl sm:text-4xl font-black text-white mb-3 leading-tight">Terms &amp; Conditions</h1>
                 <p className="text-gray-500 text-sm mb-10">Last updated: {LAST_UPDATED}</p>

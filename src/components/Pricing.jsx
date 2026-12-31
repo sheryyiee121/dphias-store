@@ -51,7 +51,7 @@ const plans = [
   },
 ]
 
-export default function Pricing() {
+export default function Pricing({ standalone = false }) {
   return (
     <section id="pricing" className="relative py-28 bg-[#070a08] overflow-hidden">
       {/* Background */}
@@ -74,12 +74,18 @@ export default function Pricing() {
           <div className="inline-flex items-center gap-2 border-l-2 border-lime-400 bg-white/[0.04] px-4 py-2 mb-6">
             <span className="text-emerald-400 text-xs font-bold uppercase tracking-widest">Firestick • Sky Glass • 4K • 8K</span>
           </div>
-          <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-5 tracking-[-0.04em]">
+          {standalone ? (
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-5 tracking-[-0.04em]">
+              Firestick IPTV <span className="text-lime-400">packages &amp; prices</span>
+            </h1>
+          ) : (
+            <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-5 tracking-[-0.04em]">
             Choose your{' '}
             <span className="text-lime-400">screen time.</span>
-          </h2>
+            </h2>
+          )}
           <p className="text-gray-500 max-w-2xl mx-auto text-lg">
-            Premium IPTV packages for Amazon Firestick, Sky Glass, Fire TV Stick & all Smart TVs — 28,000+ channels in stunning 4K & 8K quality
+            Compare the listed IPTV package prices, durations and device limits for Amazon Fire TV Stick, Sky Glass and compatible Smart TVs.
           </p>
         </div>
 

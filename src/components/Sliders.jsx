@@ -14,10 +14,10 @@ const movieSlides = [
 ];
 
 const stats = [
-  { value: "6 Years", sub: "In Business" },
-  { value: "+5,400", sub: "Clients" },
-  { value: "+150,000", sub: "Films & Series" },
-  { value: "+22,000", sub: "Channels" },
+  { value: "4", sub: "Package options" },
+  { value: "1–12", sub: "Month terms" },
+  { value: "2–5+", sub: "Listed devices" },
+  { value: "HD–8K", sub: "Listed formats" },
 ];
 
 function PosterTrack({ reverse = false }) {
@@ -28,11 +28,11 @@ function PosterTrack({ reverse = false }) {
           key={`${movie.label}-${offset}-${index}`}
           href="/pricing"
           className="group relative block h-[250px] w-[170px] shrink-0 overflow-hidden rounded-[22px] border border-white/10 bg-[#101312] sm:h-[280px] sm:w-[190px]"
-          aria-label={`View Sophia Store package for ${movie.label}`}
+          aria-label={`View SofiaPro package options for ${movie.label}`}
         >
           <img
             src={movie.src}
-            alt={`${movie.label} — available through Sophia Store`}
+            alt={`${movie.label} poster`}
             loading="lazy"
             decoding="async"
             className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
@@ -76,13 +76,13 @@ export default function Sliders() {
 
       <div className="mx-auto mb-12 max-w-[1440px] px-6 text-center sm:px-8 lg:px-12">
         <span className="mb-5 inline-block rounded-full border border-lime-400/20 bg-lime-400/5 px-4 py-2 text-xs font-black uppercase tracking-[0.22em] text-lime-300">
-          150,000+ titles ready to watch
+          Film and series package options
         </span>
         <h2 className="text-4xl font-black leading-tight text-white sm:text-5xl lg:text-6xl">
           Pick the plan.<br /><span className="text-lime-400">Play it everywhere.</span>
         </h2>
         <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-white/55">
-          Premium UK IPTV with live TV, films, series and sport on Firestick, Sky Glass and every screen you own.
+          Compare SofiaPro plans for Fire TV Stick, Sky Glass and compatible Smart TVs, then check each package’s listed features and device allowance.
         </p>
       </div>
 
@@ -100,7 +100,7 @@ export default function Sliders() {
 
       <h2 className="sr-only">Best Firestick Packages & IPTV Subscription UK</h2>
       <p className="sr-only">
-        Looking for the best UK IPTV deals? Enjoy over 150,000 VOD titles, live sports, and 22,000+ channels in 4K quality.
+        Explore IPTV packages in the UK for Fire TV Stick, Sky Glass and compatible Smart TVs. Package availability and features are shown on the pricing page.
       </p>
     </section>
   );

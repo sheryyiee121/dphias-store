@@ -53,8 +53,8 @@ export default function Navbar() {
                 <ShoppingBag size={20} className="text-white" />
               </Motion.div>
               <div className="leading-tight">
-                <span className="block text-white font-black text-sm tracking-[0.08em]">SOPHIA</span>
-                <span className="block text-emerald-400 text-[8px] font-bold tracking-[0.28em] uppercase">Store • 4K • 8K</span>
+                <span className="block text-white font-black text-sm tracking-[0.08em]">SofiaPro</span>
+                <span className="block text-emerald-400 text-[8px] font-bold tracking-[0.28em] uppercase">Streaming packages</span>
               </div>
             </a>
 

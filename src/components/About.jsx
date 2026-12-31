@@ -1,27 +1,23 @@
-import SeoHead from './SeoHead'
-
 export default function About() {
   return (
     <main className="relative bg-[#0a0a0a] pt-32 pb-24">
-      <SeoHead />
-
       <article className="max-w-3xl mx-auto px-6 sm:px-8">
-        <h1 className="text-3xl sm:text-4xl font-black text-white mb-3 leading-tight">About Sophia Store</h1>
-        <p className="text-gray-500 text-sm mb-10">UK IPTV for Firestick, Sky Glass and Smart TVs</p>
+        <h1 className="text-3xl sm:text-4xl font-black text-white mb-3 leading-tight">About SofiaPro</h1>
+        <p className="text-gray-500 text-sm mb-10">Streaming packages for Fire TV Stick, Sky Glass and compatible Smart TVs</p>
 
         <div className="space-y-6 text-gray-300 text-base leading-relaxed">
           <p>
-            Sophia Store supplies IPTV subscriptions for viewers in the United Kingdom. We help customers watch live TV, sports, films and on-demand titles on devices they already own — including Amazon Fire Stick, Fire TV Stick 4K, Sky Glass and other Smart TVs.
+            SofiaPro lists prepaid IPTV packages for viewers in the United Kingdom. The packages are intended for compatible devices customers may already own, including Amazon Fire TV Stick, Fire TV Stick 4K, Sky Glass and selected Smart TVs.
           </p>
           <p>
-            Plans, prices and device limits are listed on our{' '}
+            Plan terms, prices and listed device limits are on the{' '}
             <a href="/pricing" className="text-emerald-400 hover:underline">pricing page</a>
-            . Setup steps are on our{' '}
+            . The{' '}
             <a href="/setup" className="text-emerald-400 hover:underline">setup guide</a>
-            . Support and orders are handled through WhatsApp and email — not through an automated checkout.
+            {' '}covers general setup steps. Orders and questions are handled through WhatsApp and email rather than an automated checkout.
           </p>
           <p>
-            We are based around serving UK customers. For help, use the{' '}
+            For help, use the{' '}
             <a href="/contact" className="text-emerald-400 hover:underline">contact form</a>
             , WhatsApp or phone on{' '}
             <a href="tel:+447307389955" className="text-emerald-400 hover:underline">+44 7307 389955</a>
@@ -30,7 +26,7 @@ export default function About() {
             .
           </p>
           <p>
-            Refunds, if the service does not work, are described in our{' '}
+            Refund requests and the applicable process are described in our{' '}
             <a href="/refund-policy" className="text-emerald-400 hover:underline">terms and refund policy</a>
             . How we handle personal data is in our{' '}
             <a href="/privacy" className="text-emerald-400 hover:underline">privacy policy</a>

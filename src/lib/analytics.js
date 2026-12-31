@@ -2,7 +2,7 @@
  * GA4 helpers. Initial page_view is sent by gtag config in index.html.
  */
 
-const MEASUREMENT_ID = 'G-6ZZM0FFB0P'
+const MEASUREMENT_ID = 'G-SOFIAPRO_NEW_ID'
 
 function pagePath() {
   return window.location.pathname + window.location.search + window.location.hash

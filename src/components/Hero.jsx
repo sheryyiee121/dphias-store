@@ -34,20 +34,20 @@ export default function Hero() {
         <div className="max-w-3xl">
           <div className="inline-flex items-center gap-3 rounded-none border-l-2 border-lime-400 bg-white/[0.04] px-4 py-3 mb-8">
             <span className="w-2 h-2 rounded-full bg-lime-400 animate-pulse" />
-            <span className="text-white/70 text-xs font-black uppercase tracking-[0.18em]">Live, films and sport. One subscription.</span>
+            <span className="text-white/70 text-xs font-black uppercase tracking-[0.18em]">SofiaPro streaming packages for UK homes</span>
           </div>
 
           <h1 className="text-[3.25rem] sm:text-7xl lg:text-[5.75rem] font-black text-white leading-[0.92] mb-7 tracking-[-0.055em]">
-            Everything you watch.<br />
+            Firestick IPTV<br />
             <span className="text-lime-400">
-              One powerful plan.
+              packages for the UK.
             </span>
           </h1>
 
           <p className="text-gray-400 text-lg sm:text-xl max-w-xl mb-10 leading-relaxed">
-            Premium IPTV for <strong className="text-gray-300 font-semibold">Amazon Firestick</strong>,{' '}
+            Compare prepaid IPTV packages for <strong className="text-gray-300 font-semibold">Amazon Fire TV Stick</strong>,{' '}
             <strong className="text-gray-300 font-semibold">Sky Glass</strong>,{' '}
-            <strong className="text-gray-300 font-semibold">Fire TV Stick 4K</strong> & all Smart TVs — 28,000+ live channels, sports, movies in stunning <strong className="text-emerald-400 font-semibold">4K & 8K</strong> across the UK.
+            <strong className="text-gray-300 font-semibold">Fire TV Stick 4K</strong> and compatible Smart TVs. Review each plan’s listed screens, streaming options and term before contacting SofiaPro.
           </p>
 
           <div className="flex flex-wrap gap-4 mb-14">
@@ -73,9 +73,9 @@ export default function Hero() {
           <div className="flex flex-wrap items-center gap-8 sm:gap-10 pt-8 border-t border-white/5">
             {[
               { value: '4K/8K', label: 'Ultra HD', highlight: true },
-              { value: '28,000+', label: 'Live Channels', highlight: false },
-              { value: '24/7', label: 'UK Support', highlight: false },
-              { value: '99.9%', label: 'Uptime', highlight: false },
+              { value: '4', label: 'Package options', highlight: false },
+              { value: 'UK', label: 'Customer enquiries', highlight: false },
+              { value: 'No', label: 'Auto-renewal listed', highlight: false },
             ].map((s, i) => (
               <div key={i} className="text-center">
                 <div className={`text-3xl sm:text-4xl font-black ${s.highlight ? 'text-transparent bg-clip-text bg-gradient-to-r from-emerald-500 to-lime-400' : 'text-white'}`}>{s.value}</div>

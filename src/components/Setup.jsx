@@ -3,23 +3,23 @@ import { Monitor, Download, Key, PlayCircle } from 'lucide-react'
 export default function Setup() {
     const steps = [
         {
-            title: "1. Prepare your device",
-            desc: "Go to Settings > My Fire TV > Developer Options. Turn ON 'Apps from Unknown Sources'.",
+            title: "1. Check your device",
+            desc: "Confirm your Fire TV Stick model, internet connection and the app requirements before you begin.",
             icon: Monitor
         },
         {
-            title: "2. Download App",
-            desc: "Search for 'Downloader' in the Amazon App Store. Install and open it.",
+            title: "2. Choose a compatible player",
+            desc: "Install a compatible IPTV player from the official app store where available. If an app requires another installation method, follow its publisher's current instructions and only use a source you trust.",
             icon: Download
         },
         {
-            title: "3. Enter Code",
-            desc: "In Downloader, enter our premium app code or URL to install the IPTV player.",
+            title: "3. Add your service details",
+            desc: "Use the login details supplied for your chosen package. Check the player’s instructions for the correct playlist or account format.",
             icon: Key
         },
         {
-            title: "4. Login & Stream",
-            desc: "Open the app, enter the Username and Password we provided via WhatsApp, and enjoy 4K streaming!",
+            title: "4. Sign in and test",
+            desc: "Open the player, enter the supplied details and test playback. Available channels and picture quality depend on your package, device, app and connection.",
             icon: PlayCircle
         }
     ]
@@ -33,10 +33,10 @@ export default function Setup() {
                     <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 mb-6">
                         <span className="text-emerald-400 text-xs font-bold uppercase tracking-widest">Installation</span>
                     </div>
-                    <h2 className="text-4xl sm:text-5xl font-black text-white mb-5">
+                    <h1 className="text-4xl sm:text-5xl font-black text-white mb-5">
                         Quick <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-500 to-lime-400">Setup Guide</span>
-                    </h2>
-                    <p className="text-gray-500 text-lg">Follow these 4 simple steps to install our premium packages on your Firestick.</p>
+                    </h1>
+                    <p className="text-gray-500 text-lg">Use these four steps to prepare a compatible Fire TV Stick and add your package details.</p>
                 </div>
 
                 <div className="grid sm:grid-cols-2 gap-6">

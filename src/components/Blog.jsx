@@ -62,9 +62,9 @@ function BlogCard({ post }) {
           <span>•</span>
           <time dateTime={post.date}>{new Date(post.date).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}</time>
         </div>
-        <h3 className="text-white font-bold text-lg mb-3 group-hover:text-emerald-400 transition-colors leading-snug">
+        <h2 className="text-white font-bold text-lg mb-3 group-hover:text-emerald-400 transition-colors leading-snug">
           {post.title}
-        </h3>
+        </h2>
         <p className="text-gray-500 text-sm leading-relaxed mb-4">{post.desc}</p>
         <div className="flex flex-wrap gap-1.5 mb-5">
           {post.keywords.slice(0, 3).map((kw) => (
@@ -83,7 +83,8 @@ function BlogCard({ post }) {
 }
 
 function FullBlogArticle({ post, highlighted, standalone = false }) {
-  const TitleTag = standalone ? 'h1' : 'h3'
+  const TitleTag = standalone ? 'h1' : 'h2'
+  const SectionHeading = standalone ? 'h2' : 'h3'
   return (
     <article
       id={`blog-${post.slug}`}
@@ -150,7 +151,7 @@ function FullBlogArticle({ post, highlighted, standalone = false }) {
           <div className="space-y-8" itemProp="articleBody">
             {post.sections.map((section) => (
               <section key={section.id} id={section.id} className="scroll-mt-28">
-                <h2 className="text-xl sm:text-2xl font-black text-white mb-4">{section.heading}</h2>
+                <SectionHeading className="text-xl sm:text-2xl font-black text-white mb-4">{section.heading}</SectionHeading>
                 {section.subsections?.map((subsection) => (
                   <div key={subsection.heading} className="mt-6">
                     <h3 className="text-lg font-bold text-emerald-100 mb-3">{subsection.heading}</h3>
@@ -270,12 +271,12 @@ export default function Blog({ selectedSlug: selectedSlugProp = null }) {
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 mb-6">
             <span className="text-emerald-400 text-xs font-bold uppercase tracking-widest">IPTV UK Blog & Guides</span>
           </div>
-          <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-5">
+          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white mb-5">
             IPTV Packages{' '}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-500 to-lime-400">UK Guides</span>
-          </h2>
+          </h1>
           <p className="text-gray-500 max-w-2xl mx-auto text-lg">
-            Expert guides on IPTV packages UK, FIFA World Cup 2026 streaming, Amazon Fire Stick setup, Sky Glass, Sky Sports IPTV, and premium subscriptions for UK viewers.
+            Clear, practical articles for UK viewers comparing streaming devices, checking broadband requirements, setting up a Fire TV Stick and understanding package terms.
           </p>
         </div>
 

@@ -7,7 +7,6 @@ import {
   OG_IMAGE,
   PAGE_SEO,
   keywordsMetaContent,
-  ALL_SEO_KEYWORDS,
 } from '../seo/seoConfig'
 import { blogPosts } from '../data/blogPosts'
 import { faqs } from '../data/faqs'
@@ -45,11 +44,22 @@ export default function SeoHead({ title: titleProp, description: descProp, path:
     const canonicalPath =
       path === '/refund' || path === '/refund-policy' || path === '/refunds-policy' ? '/terms' : path
     const canonical = canonicalPath === '/' ? `${SITE_URL}/` : `${SITE_URL}${canonicalPath}`
+    const knownPath =
+      path === '/' ||
+      Boolean(page) ||
+      path === '/blog' ||
+      Boolean(articlePost)
 
     document.title = title
     upsertMeta('name', 'description', description)
     upsertMeta('name', 'keywords', keywordsMetaContent())
-    upsertMeta('name', 'robots', 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1')
+    upsertMeta(
+      'name',
+      'robots',
+      knownPath
+        ? 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'
+        : 'noindex, follow',
+    )
     upsertMeta('name', 'author', SITE_NAME)
 
     upsertMeta('property', 'og:type', articlePost ? 'article' : 'website')
@@ -71,83 +81,116 @@ export default function SeoHead({ title: titleProp, description: descProp, path:
 
     upsertLink('canonical', canonical)
 
-    const blogSchemas = blogPosts.map((post) => ({
-      '@type': 'BlogPosting',
-      headline: post.title,
-      description: post.desc,
-      image: post.img,
-      datePublished: post.date,
-      author: { '@type': 'Organization', name: SITE_NAME },
-      publisher: { '@type': 'Organization', name: SITE_NAME, url: `${SITE_URL}/` },
-      mainEntityOfPage: {
-        '@type': 'WebPage',
-        '@id': post.metaTitle ? `${SITE_URL}/blog/${post.slug}` : `${SITE_URL}/blog`,
-      },
-      keywords: post.keywords.join(', '),
-      inLanguage: 'en-GB',
-      url: post.metaTitle ? `${SITE_URL}/blog/${post.slug}` : `${SITE_URL}/blog`,
-    }))
-
-    const articleBreadcrumb = articlePost
-      ? {
-          '@type': 'BreadcrumbList',
-          itemListElement: [
-            { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
-            { '@type': 'ListItem', position: 2, name: 'Blog', item: `${SITE_URL}/blog` },
-            { '@type': 'ListItem', position: 3, name: articlePost.title, item: `${SITE_URL}/blog/${articlePost.slug}` },
-          ],
-        }
-      : null
-
-    const articleFaq = articlePost?.faqs?.length
-      ? {
-          '@type': 'FAQPage',
-          mainEntity: articlePost.faqs.map((faq) => ({
-            '@type': 'Question',
-            name: faq.question,
-            acceptedAnswer: { '@type': 'Answer', text: faq.answer },
-          })),
-        }
-      : null
-
+    const webpageUrl = canonical
+    const organizationId = `${SITE_URL}/#organization`
+    const breadcrumbNames = {
+      '/pricing': 'Packages',
+      '/setup': 'Setup guide',
+      '/blog': 'Blog',
+      '/faq': 'FAQs',
+      '/contact': 'Contact',
+      '/about': 'About',
+      '/terms': 'Terms & Conditions',
+      '/privacy': 'Privacy policy',
+    }
     const jsonLd = {
       '@context': 'https://schema.org',
       '@graph': [
         {
-          '@type': 'WebSite',
-          name: SITE_NAME,
-          url: `${SITE_URL}/`,
-          description: SEO_DESCRIPTION,
-          inLanguage: 'en-GB',
-          publisher: { '@type': 'Organization', name: SITE_NAME, url: `${SITE_URL}/` },
-        },
-        {
           '@type': 'Organization',
+          '@id': organizationId,
           name: SITE_NAME,
           url: `${SITE_URL}/`,
           description: SEO_DESCRIPTION,
           areaServed: { '@type': 'Country', name: 'United Kingdom' },
+          contactPoint: {
+            '@type': 'ContactPoint',
+            telephone: '+44 7307 389955',
+            email: 'luxetrade4@gmail.com',
+            contactType: 'customer support',
+            areaServed: 'GB',
+            availableLanguage: 'English',
+          },
+        },
+        {
+          '@type': 'WebSite',
+          '@id': `${SITE_URL}/#website`,
+          name: SITE_NAME,
+          url: `${SITE_URL}/`,
+          description: SEO_DESCRIPTION,
+          inLanguage: 'en-GB',
+          publisher: { '@id': organizationId },
         },
         {
           '@type': 'WebPage',
-          '@id': `${SITE_URL}/#webpage`,
-          name: SEO_TITLE,
-          description: SEO_DESCRIPTION,
-          url: `${SITE_URL}/`,
-          isPartOf: { '@type': 'WebSite', name: SITE_NAME, url: `${SITE_URL}/` },
-          keywords: ALL_SEO_KEYWORDS.join(', '),
-        },
-        {
-          '@type': 'Blog',
-          name: 'IPTV Packages UK Guides',
-          description: 'UK IPTV guides for Fire Stick, Sky Glass, Sky Sports, and premium streaming packages.',
-          url: `${SITE_URL}/blog`,
+          '@id': `${webpageUrl}#webpage`,
+          name: title,
+          description,
+          url: webpageUrl,
+          isPartOf: { '@id': `${SITE_URL}/#website` },
           inLanguage: 'en-GB',
-          blogPost: blogSchemas,
         },
-        ...blogSchemas,
-        ...(articleBreadcrumb ? [articleBreadcrumb] : []),
-        ...(articleFaq ? [articleFaq] : []),
+        ...(path !== '/'
+          ? [
+              {
+                '@type': 'BreadcrumbList',
+                itemListElement: [
+                  { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+                  ...(articlePost
+                    ? [{ '@type': 'ListItem', position: 2, name: 'Blog', item: `${SITE_URL}/blog` }]
+                    : []),
+                  {
+                    '@type': 'ListItem',
+                    position: articlePost ? 3 : 2,
+                    name: articlePost ? articlePost.title : breadcrumbNames[path] || title,
+                    item: webpageUrl,
+                  },
+                ],
+              },
+            ]
+          : []),
+        ...(path === '/pricing'
+          ? [
+              {
+                '@type': 'Service',
+                name: 'SofiaPro streaming subscription packages',
+                serviceType: 'Streaming subscription',
+                description,
+                provider: { '@id': organizationId },
+                areaServed: { '@type': 'Country', name: 'United Kingdom' },
+                url: webpageUrl,
+              },
+            ]
+          : []),
+        ...(articlePost
+          ? [
+              {
+                '@type': 'BlogPosting',
+                '@id': `${webpageUrl}#article`,
+                headline: articlePost.title,
+                description: articlePost.desc,
+                image: articlePost.img,
+                datePublished: articlePost.date,
+                author: { '@id': organizationId },
+                publisher: { '@id': organizationId },
+                mainEntityOfPage: { '@id': `${webpageUrl}#webpage` },
+                url: webpageUrl,
+                inLanguage: 'en-GB',
+              },
+              ...(articlePost.faqs?.length
+                ? [
+                    {
+                      '@type': 'FAQPage',
+                      mainEntity: articlePost.faqs.map((faq) => ({
+                        '@type': 'Question',
+                        name: faq.question,
+                        acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+                      })),
+                    },
+                  ]
+                : []),
+            ]
+          : []),
         ...(path === '/faq'
           ? [
               {

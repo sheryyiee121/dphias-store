@@ -1,243 +1,105 @@
-/**
- * SEO config — primary phrases from your keyword research + IPTV / UK terms.
- * Note: Google ignores meta keywords; Bing may use lightly. Title + description + body copy matter most.
- */
-
 export const SITE_URL = 'https://sophiapro.store'
-export const SITE_NAME = 'Sophia Store'
+export const SITE_NAME = 'SofiaPro'
 
-/** Unique search phrases from your Wordstream list (deduped; noisy duplicates removed) */
-export const RESEARCH_KEYWORDS = [
-  'fire stick',
-  'fire stick stick',
-  'fire tv',
-  'amazon fire stick',
-  'amazon fire stick amazon',
-  'fire tv stick amazon fire tv',
-  'firestick tv stick',
-  'fire stick amazon fire stick',
-  'amazon fire stick amazon fire stick',
-  'amazon fire tv fire stick',
-  'fire amazon fire stick',
-  'stick fire stick',
-  'amazon fire fire stick',
-  'amazon stick fire stick',
-  'fire stick in amazon',
-  'amazon fire stick stick',
-  'amazon fire tv stick',
-  'amazon fire tv stick tv',
-  'amazon fire tv stick amazon',
-  'fire tv fire stick',
-  'stick amazon fire tv',
-  'fire tv stick fire tv stick',
-  'amazon tv fire tv stick',
-  'fire tv stick stick',
-  'amazon tv tv',
-]
-
-/** Service / intent keywords — natural SEO, not stuffing */
-export const SERVICE_KEYWORDS = [
-  // Core IPTV UK
+export const SEO_KEYWORDS = [
+  'sky glass firestick subscription price',
+  'firestick iptv subscription',
+  'firestick subscription',
+  'firestick packages',
+  'firestick subscription iptv',
+  'iptv sky glass firestick',
+  'buy firestick with all channels',
+  'sky glass firestick',
+  'iptv firestick uk',
+  'firestick sky glass',
   'IPTV UK',
   'IPTV packages UK',
-  'best IPTV UK',
-  'cheap IPTV UK',
   'IPTV subscription UK',
-  'premium IPTV subscription',
-  'best IPTV subscription UK',
-  'IPTV service UK',
-  'UK IPTV packages',
-  'affordable IPTV UK',
-  'IPTV trial UK',
-  'IPTV reseller UK',
-  'no buffering IPTV UK',
-  'stable IPTV UK',
-  'IPTV 2026 UK',
-  'buy IPTV UK',
-  'IPTV shop UK',
-  'IPTV store UK',
-
-  // Firestick / Fire TV
-  'Fire Stick packages',
-  'Firestick IPTV',
   'Firestick IPTV UK',
-  'Amazon Fire TV',
-  'Amazon Fire Stick IPTV',
-  'Fire TV Stick 4K',
-  'Fire Stick 4K',
-  'Fire Stick 4K Max',
-  'live TV Fire Stick',
-  'Fire Stick IPTV setup',
-  'best Fire Stick IPTV UK',
   'Firestick packages UK',
-  'firestick streaming UK',
-  'Amazon Fire Stick UK',
-  'fire tv stick iptv UK',
-
-  // Sky Glass / Sky Sports
+  'Fire Stick packages',
+  'Amazon Fire TV Stick 4K',
+  'IPTV for Firestick',
   'Sky Glass IPTV',
   'Sky Glass streaming',
-  'Sky Glass 4K',
-  'Sky Glass 8K',
-  'Firestick Sky Glass',
-  'Sky Sports IPTV',
-  'watch Sky Sports cheap UK',
-  'Sky Sports alternative UK',
-  'Sky Sports without contract',
-
-  // Quality & Tech
   '4K IPTV UK',
   '8K streaming UK',
-  '8K IPTV',
-  '4K 8K TV subscription',
-  'HD IPTV UK',
-  'Ultra HD IPTV UK',
-  '4K streaming stick UK',
-  'streaming stick UK',
-  'IPTV 4K channels UK',
-
-  // Channels & Content
-  'IPTV 22000 channels UK',
-  'IPTV live sports UK',
-  'IPTV Premier League UK',
-  'IPTV Champions League UK',
-  'IPTV PPV UK',
-  'IPTV VOD UK',
-  'IPTV movies UK',
-  'IPTV kids channels UK',
-  'IPTV international channels UK',
-  'IPTV Arabic channels UK',
-
-  // Pricing & Value
-  'cheap IPTV packages UK',
-  'IPTV 6 month subscription UK',
-  'IPTV yearly subscription UK',
-  'IPTV monthly subscription UK',
-  'IPTV cut the cord UK',
-  'IPTV cancel cable UK',
-  'IPTV vs Sky UK',
-  'IPTV vs cable UK',
-  'IPTV vs Virgin Media UK',
-
-  // Setup & Support
+  'live TV Fire Stick',
   'IPTV setup guide UK',
-  'how to install IPTV UK',
-  'IPTV app for Firestick UK',
-  'IPTV m3u UK',
-  'xtream codes UK',
-  'IPTV player UK',
-  'IPTV EPG UK',
-  'IPTV activation UK',
-
-  // FIFA World Cup
-  'FIFA World Cup 2026',
-  'FIFA World Cup UK',
-  'watch FIFA World Cup UK',
-  'FIFA World Cup IPTV',
-  'FIFA World Cup Fire Stick',
-  'FIFA live stream UK',
-  'World Cup streaming UK',
-  'World Cup IPTV UK',
-  'FIFA World Cup streaming',
-  'England World Cup 2026',
-  'FIFA football IPTV UK',
-  'World Cup Fire Stick UK',
-  'FIFA IPTV packages UK',
-  'cheap World Cup streaming UK',
-  'FIFA World Cup 4K UK',
-
-  // Long-tail buyer intent
-  'best IPTV for Firestick UK 2026',
-  'IPTV packages UK with Sky Sports',
-  'IPTV subscription UK no contract',
-  'firestick packages with sports channels UK',
-  'best streaming service UK 2026',
-  'IPTV quicktv packages UK',
-  'quicktv packages UK',
-  'quick tv packages firestick',
-  'sky glass firestick subscription price',
-  'firestick packages',
-  'firestick packages uk',
-  'sky glass firestick subscription',
-  'iptv sky glass firestick',
-  'sky glass iptv',
-  'sky glass subscription firestick',
-  'fire stick packages',
-  'how much is a firestick subscription',
-  'firestick tv packages',
+  'IPTV packages for Smart TVs',
+  'monthly IPTV subscription UK',
+  'annual IPTV subscription UK',
+  'IPTV device compatibility',
+  'Fire TV Stick IPTV setup',
+  'UK streaming packages',
 ]
 
-export const ALL_SEO_KEYWORDS = [...new Set([...RESEARCH_KEYWORDS, ...SERVICE_KEYWORDS])]
+export function keywordsMetaContent() {
+  return SEO_KEYWORDS.join(', ')
+}
 
-export const SEO_TITLE =
-  'Best Firestick IPTV Packages UK 2026 | 4K 8K Sky Sports | Amazon Fire Stick Subscription'
+export const SEO_TITLE = 'SofiaPro | Firestick IPTV Packages UK'
 
 export const SEO_DESCRIPTION =
-  "UK's #1 Firestick & Sky Glass IPTV packages — 22,000+ live channels, 150,000+ VOD titles in 4K & 8K Ultra HD. Watch Sky Sports, Premier League, FIFA World Cup 2026 & more. From £19/mo. Instant setup & 24/7 UK support."
+  'Compare four prepaid IPTV packages for Fire TV Stick, Sky Glass and compatible Smart TVs. Plans start at £19; check device limits, durations and setup details before enquiring.'
 
 export const OG_IMAGE =
   'https://images.unsplash.com/photo-1593784991095-a205069470b6?w=1200&q=80'
 
-/** Inner-page SEO only. Homepage title + description are never overridden. */
 export const PAGE_SEO = {
   '/pricing': {
-    title: 'Firestick IPTV Packages UK Pricing | Sky Glass 4K 8K | From £19',
+    title: 'Sky Glass & Firestick Subscription Price UK | SofiaPro',
     description:
-      'Firestick packages UK prices: Basic £19/month, Standard £49/6 months, Premium £59/year, Ultimate £69. Sky Glass, Fire TV Stick 4K & 8K IPTV.',
+      'Compare Firestick IPTV subscription prices from £19, including monthly and annual plans. Check SofiaPro package terms, device limits and Sky Glass compatibility.',
   },
   '/blog': {
-    title: 'IPTV UK Guides | Firestick Packages, Sky Glass & Subscription Prices',
+    title: 'Firestick, IPTV & Streaming Guides for UK Viewers | SofiaPro',
     description:
-      'UK IPTV guides: Firestick packages, Sky Glass subscription price, how much a Firestick subscription costs, and Fire TV Stick setup.',
+      'Practical UK guides to Fire TV Stick setup, streaming devices, broadband speeds, buffering and comparing IPTV package details.',
   },
   '/setup': {
-    title: 'Fire Stick IPTV Setup Guide UK | Amazon Fire TV Stick 4K',
+    title: 'Firestick IPTV Setup Guide UK | SofiaPro',
     description:
-      'Step-by-step Fire Stick IPTV setup for Amazon Fire TV Stick 4K and Sky Glass in the UK. Instant activation and 24/7 support.',
+      'A straightforward guide to preparing a Fire TV Stick, choosing a compatible player, entering supplied login details and troubleshooting setup.',
   },
   '/faq': {
-    title: 'Firestick IPTV FAQ UK | Sky Glass, Devices & Support',
+    title: 'IPTV Package FAQ: Devices, Setup & Support | SofiaPro',
     description:
-      'FAQ for Firestick IPTV UK: devices, Sky Glass, contracts, activation, 4K/8K streaming, and multi-TV Firestick packages.',
+      'Answers about SofiaPro package durations, supported devices, connection requirements, setup, multiple screens and contacting support.',
   },
   '/contact': {
-    title: 'Contact Firestick IPTV UK | WhatsApp Support | Sophia Store',
+    title: 'Contact SofiaPro | IPTV Package & Setup Enquiries',
     description:
-      'Contact Sophia Store for Firestick, Sky Glass and IPTV UK support. WhatsApp activation and UK-based help.',
+      'Ask SofiaPro about package options, compatible devices or setup. Contact us by WhatsApp, phone, email or the enquiry form.',
   },
   '/about': {
-    title: 'About Sophia Store | Firestick & Sky Glass IPTV UK',
+    title: 'About SofiaPro | UK Streaming Packages',
     description:
-      'About Sophia Store: UK IPTV for Amazon Firestick, Sky Glass and Smart TVs. Contact, support hours and how we work.',
+      'Learn how SofiaPro presents its prepaid streaming packages, supported devices, setup information and customer contact options.',
   },
   '/terms': {
-    title: 'Terms & Conditions | Sophia Store',
+    title: 'Terms & Conditions | SofiaPro',
     description:
-      'Terms and conditions for Sophia Store IPTV subscriptions, including our 15-day refund policy if the service does not work.',
+      'Read the terms for SofiaPro subscriptions, including ordering, compatibility, account use, service availability and the published refund policy.',
   },
   '/refund': {
-    title: 'Refund Policy | Sophia Store',
+    title: 'Refund Policy | SofiaPro',
     description:
-      '15-day refund policy for Sophia Store IPTV subscriptions if the service does not work.',
+      'Review SofiaPro’s refund process, eligibility period and the steps to contact the team if a purchased service does not work.',
   },
   '/refund-policy': {
-    title: 'Refund Policy | Sophia Store',
+    title: 'Refund Policy | SofiaPro',
     description:
-      '15-day refund policy for Sophia Store IPTV subscriptions if the service does not work.',
+      'Review SofiaPro’s refund process, eligibility period and the steps to contact the team if a purchased service does not work.',
   },
   '/refunds-policy': {
-    title: 'Refund Policy | Sophia Store',
+    title: 'Refund Policy | SofiaPro',
     description:
-      '15-day refund policy for Sophia Store IPTV subscriptions if the service does not work.',
+      'Review SofiaPro’s refund process, eligibility period and the steps to contact the team if a purchased service does not work.',
   },
   '/privacy': {
-    title: 'Privacy Policy | Sophia Store',
+    title: 'Privacy Policy | SofiaPro',
     description:
-      'Privacy policy for Sophia Store: what data we collect via the contact form, WhatsApp, analytics and ads, and how to contact us.',
+      'Find out what information SofiaPro processes through enquiries, WhatsApp, website analytics and advertising, and how to get in touch.',
   },
-}
-
-export function keywordsMetaContent(maxLength = 3500) {
-  const s = ALL_SEO_KEYWORDS.join(', ')
-  return s.length <= maxLength ? s : `${s.slice(0, maxLength - 3)}...`
 }
